@@ -1,0 +1,50 @@
+
+
+body{
+    background-color: white;
+}
+
+    .navbar {
+align-items: center;
+text-align: center;
+      display: flex;
+justify-content: space-between;
+ padding: auto;
+
+        font-size: 24.5px;
+    }
+
+    
+  .link{
+                       display: flex; 
+         padding-left: 189%;
+          text-align: center;
+                       list-style-type: none ;
+                       margin: 0 auto;
+                    }
+              .link a {
+        margin-right: auto; 
+        padding: 10px;
+                    }
+.div{
+ display: flex; 
+ align-items: center;
+text-align: center;
+
+
+        font-size: 24.5px;
+}
+
+
+.logo{
+border-radius: 50%;
+border: 5px solid rgb(47, 48, 48);
+}
+.img{
+  margin: 0 auto;
+  width: 500px;
+height: 500px;
+  display: flex;
+    text-align: center;
+    align-items: center;
+}
